@@ -1,0 +1,131 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #0077b6, #0096c7, #00b4d8);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  object-fit: cover;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0077b6;
+}
+
+/* Buttons */
+.btn-custom {
+  background: #0077b6;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background: #0096c7;
+  color: #fff;
+}
+
+/* Project Cards */
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  text-align: center;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+/* Gallery */
+.gallery img {
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Resume */
+.resume-section {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* Contact Form */
+form .form-control {
+  border-radius: 10px;
+  box-shadow: none;
+  border: 1px solid #ccc;
+}
+
+form .form-control:focus {
+  border-color: #0077b6;
+  box-shadow: 0 0 5px rgba(0, 119, 182, 0.5);
+}
+
+form .btn-custom {
+  width: 100%;
+  font-weight: bold;
+}
+
+/* Footer */
+.footer {
+  background: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer a {
+  color: #00b4d8;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #90e0ef;
+}
